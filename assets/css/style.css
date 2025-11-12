@@ -1,0 +1,20 @@
+section{
+    border: 30px solid;
+    text-align: center;
+    margin: 10px;
+    color: rgb(42, 183, 190);
+}
+.box_a {
+    background-color:blue
+    
+}
+.box_b{
+   background-color: brown;
+}
+.box_c{
+background-color: rgb(98, 16, 175);
+}
+.box{
+    padding: 30px;
+    margin: 10px;
+}
